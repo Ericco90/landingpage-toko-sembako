@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Sumber Rejeki - Galeri Sembako Lengkap</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #fef3c7 0%, #fffbeb 50%, #fde68a 100%);
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.1); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .category-badge {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-green-600 p-2 rounded-lg">
+                    <i data-lucide="shopping-basket" class="text-white w-6 h-6"></i>
+                </div>
+                <span class="text-xl font-bold text-green-700 tracking-tight">Toko Sumber Rejeki</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#beranda" class="hover:text-green-600 font-medium">Beranda</a>
+                <a href="#produk" class="hover:text-green-600 font-medium">Katalog</a>
+                <a href="#keunggulan" class="hover:text-green-600 font-medium">Keunggulan</a>
+                <a href="#testimoni" class="hover:text-green-600 font-medium">Testimoni</a>
+                <a href="#lokasi" class="hover:text-green-600 font-medium">Lokasi</a>
+                <a href="https://wa.me/628123456789" class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2 rounded-full font-semibold transition shadow-md">Pesan Sekarang</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="md:hidden text-gray-600 p-2" id="menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 py-4 space-y-4 shadow-inner">
+            <a href="#beranda" class="block hover:text-green-600 font-medium">Beranda</a>
+            <a href="#produk" class="block hover:text-green-600 font-medium">Katalog Produk</a>
+            <a href="#keunggulan" class="block hover:text-green-600 font-medium">Keunggulan</a>
+            <a href="#testimoni" class="block hover:text-green-600 font-medium">Testimoni</a>
+            <a href="#lokasi" class="block hover:text-green-600 font-medium">Lokasi</a>
+            <a href="https://wa.me/628123456789" class="block bg-orange-500 text-center text-white px-5 py-3 rounded-xl font-bold">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-gradient py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-left space-y-6">
+                <div class="inline-block bg-yellow-200 text-yellow-800 px-4 py-1 rounded-full text-sm font-bold mb-2">
+                    Promo Minggu Ini: Diskon Beras 5%
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                    Belanja Sembako <br><span class="text-green-600">Murah & Berkualitas</span>
+                </h1>
+                <p class="text-lg text-gray-700 max-w-lg">
+                    Lengkapi kebutuhan dapur Anda mulai dari beras, minyak, hingga bumbu dapur. Kami menjamin stok selalu segar setiap hari.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center md:justify-start pt-4">
+                    <a href="https://wa.me/628123456789" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center shadow-lg transition transform hover:scale-105">
+                        <i data-lucide="message-circle" class="mr-2"></i> Chat WhatsApp
+                    </a>
+                    <a href="#produk" class="bg-white border-2 border-green-600 text-green-600 hover:bg-green-50 px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center transition">
+                        Cek Katalog
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center relative">
+                <div class="relative w-80 h-80 md:w-[450px] md:h-[450px] bg-white rounded-3xl p-4 shadow-2xl rotate-3">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=800" alt="Sembako Lengkap" class="object-cover w-full h-full rounded-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-orange-500 text-white p-6 rounded-2xl shadow-xl -rotate-6 hidden md:block">
+                        <p class="text-3xl font-bold">100%</p>
+                        <p class="text-sm">Barang Segar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Produk -->
+    <section id="produk" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-green-600 font-bold uppercase tracking-widest text-sm">Pilihan Terbaik</span>
+                <h2 class="text-4xl font-bold mt-2 mb-4 text-gray-900">Galeri Produk Kami</h2>
+                <div class="w-24 h-1.5 bg-yellow-400 mx-auto rounded-full"></div>
+                <p class="text-gray-600 mt-6 max-w-2xl mx-auto">Kami menyediakan berbagai macam kebutuhan pokok dengan kualitas premium namun tetap dengan harga yang terjangkau bagi semua kalangan.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Produk 1 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=400" alt="Beras" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold uppercase">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-green-600 font-bold">Bahan Pokok</span>
+                        <h3 class="font-bold text-lg mt-1">Beras Premium 5kg</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Beras pulen pilihan, tanpa pemutih dan pengawet.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 72.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=400" alt="Minyak" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-yellow-600 font-bold">Minyak & Lemak</span>
+                        <h3 class="font-bold text-lg mt-1">Minyak Goreng 2L</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Minyak goreng kelapa sawit murni kualitas jernih.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 34.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1582722872445-41cc5a183665?auto=format&fit=crop&q=80&w=400" alt="Telur" class="w-full h-48 object-cover">
+                        <span class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold uppercase">Segar</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-orange-600 font-bold">Protein</span>
+                        <h3 class="font-bold text-lg mt-1">Telur Ayam 1kg</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Telur ayam negeri pilihan, dikirim segar setiap pagi.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 28.500</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 4 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1581447100595-3773022da14d?auto=format&fit=crop&q=80&w=400" alt="Gula" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-green-600 font-bold">Bumbu</span>
+                        <h3 class="font-bold text-lg mt-1">Gula Pasir 1kg</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Gula tebu murni kristal putih manis alami.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 17.500</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 5 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&q=80&w=400" alt="Mie Instan" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-red-600 font-bold">Instan</span>
+                        <h3 class="font-bold text-lg mt-1">Mie Instan (Dus)</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Tersedia berbagai varian rasa favorit keluarga.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 115.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 6 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=400" alt="Tepung" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-blue-600 font-bold">Bahan Kue</span>
+                        <h3 class="font-bold text-lg mt-1">Tepung Terigu 1kg</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Tepung protein sedang cocok untuk aneka masakan.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 12.500</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 7 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&q=80&w=400" alt="Susu" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-blue-400 font-bold">Minuman</span>
+                        <h3 class="font-bold text-lg mt-1">Susu Kental Manis</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Kemasan kaleng praktis untuk pelengkap minuman.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 12.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 8 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1559056199-d41902264563?auto=format&fit=crop&q=80&w=400" alt="Kopi" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-brown-600 font-bold" style="color: #4b2c20;">Minuman</span>
+                        <h3 class="font-bold text-lg mt-1">Kopi Bubuk Murni</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Kopi hitam pilihan dengan aroma yang kuat.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 10.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 9 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1607006344315-9735cd300dfd?auto=format&fit=crop&q=80&w=400" alt="Sabun" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-pink-600 font-bold">Kebersihan</span>
+                        <h3 class="font-bold text-lg mt-1">Sabun Mandi Pack</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Paket hemat isi 3 batang sabun kesehatan.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 15.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 10 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1583947581924-860bda6a26df?auto=format&fit=crop&q=80&w=400" alt="Deterjen" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-purple-600 font-bold">Kebersihan</span>
+                        <h3 class="font-bold text-lg mt-1">Deterjen Bubuk 800g</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Bersih maksimal dan wangi tahan lama.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 21.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 11 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=400" alt="Bumbu" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-red-700 font-bold">Bumbu</span>
+                        <h3 class="font-bold text-lg mt-1">Garam Yodium 500g</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Garam meja halus beryodium untuk kesehatan.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 5.000</span>
+                            <span class="text-xs text-gray-400">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 12 -->
+                <div class="bg-white rounded-3xl border border-gray-100 product-card overflow-hidden">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1599490659223-ef64a065386c?auto=format&fit=crop&q=80&w=400" alt="Snack" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="category-badge text-orange-400 font-bold">Camilan</span>
+                        <h3 class="font-bold text-lg mt-1">Biskuit Kaleng</h3>
+                        <p class="text-sm text-gray-500 mt-2 line-clamp-2">Camilan renyah teman setia minum teh.</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-green-600 font-bold text-lg">Rp 45.000</span>
+                            <span class="text-xs text-red-500 font-bold">Stok Tipis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <button class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold py-4 px-10 rounded-2xl transition">
+                    Lihat Produk Lainnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenapa Pilih Kami -->
+    <section id="keunggulan" class="py-20 bg-green-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12">Mengapa Memilih Toko Kami?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-green-100">
+                    <div class="bg-green-600 w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white shadow-lg">
+                        <i data-lucide="badge-dollar-sign" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Harga Paling Murah</h3>
+                    <p class="text-gray-600">Selisih harga yang lumayan untuk penghematan bulanan Anda.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-green-100">
+                    <div class="bg-yellow-500 w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white shadow-lg">
+                        <i data-lucide="package-search" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Produk Super Lengkap</h3>
+                    <p class="text-gray-600">Satu tempat untuk semua kebutuhan dapur dan kebersihan rumah.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-green-100">
+                    <div class="bg-orange-500 w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white shadow-lg">
+                        <i data-lucide="smile" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Pelayanan Ramah</h3>
+                    <p class="text-gray-600">Pelanggan adalah keluarga. Kami siap membantu dengan tulus.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-green-100">
+                    <div class="bg-green-500 w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white shadow-lg">
+                        <i data-lucide="truck" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Pengantaran Cepat</h3>
+                    <p class="text-gray-600">Pesan lewat WA, tim kami siap antar ke depan pintu rumah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni" class="py-20 bg-yellow-400">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12 text-gray-900">Kata Pelanggan Setia</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-xl relative">
+                    <i data-lucide="quote" class="text-yellow-400 absolute top-4 left-4 opacity-30 w-10 h-10"></i>
+                    <p class="mb-6 text-gray-700 italic">"Harganya beneran paling murah di sekitar sini. Barangnya juga selalu lengkap, nggak perlu pindah-pindah toko lagi."</p>
+                    <div class="flex items-center justify-center space-x-3">
+                        <div class="bg-green-100 w-10 h-10 rounded-full flex items-center justify-center font-bold text-green-700">E</div>
+                        <p class="font-bold text-green-700">Bu Endang</p>
+                    </div>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-xl relative scale-105 z-10">
+                    <i data-lucide="quote" class="text-yellow-400 absolute top-4 left-4 opacity-30 w-10 h-10"></i>
+                    <p class="mb-6 text-gray-700 italic">"Paling suka pelayanan lewat WhatsApp-nya. Fast respon dan bisa diantar ke rumah pas saya lagi repot masak."</p>
+                    <div class="flex items-center justify-center space-x-3">
+                        <div class="bg-green-100 w-10 h-10 rounded-full flex items-center justify-center font-bold text-green-700">S</div>
+                        <p class="font-bold text-green-700">Mbak Sari</p>
+                    </div>
+                </div>
+                <div class="bg-white p-10 rounded-3xl shadow-xl relative">
+                    <i data-lucide="quote" class="text-yellow-400 absolute top-4 left-4 opacity-30 w-10 h-10"></i>
+                    <p class="mb-6 text-gray-700 italic">"Toko langganan saya dari dulu. Orangnya ramah-ramah, timbangannya juga jujur. Sukses terus Sumber Rejeki!"</p>
+                    <div class="flex items-center justify-center space-x-3">
+                        <div class="bg-green-100 w-10 h-10 rounded-full flex items-center justify-center font-bold text-green-700">B</div>
+                        <p class="font-bold text-green-700">Pak RT Bambang</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lokasi -->
+    <section id="lokasi" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Lokasi Toko Kami</h2>
+                <p class="text-gray-600">Kunjungi toko fisik kami untuk melihat produk secara langsung</p>
+            </div>
+            <div class="max-w-5xl mx-auto rounded-[2rem] overflow-hidden shadow-2xl border-8 border-gray-50">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126748.56347862248!2d107.5731164!3d-6.9034443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6398252477f%3A0x146a9440548d57!2sBandung%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1715678901234!5m2!1sen!2sid" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-green-600 text-white text-center relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 bg-green-500 w-40 h-40 rounded-full opacity-50"></div>
+        <div class="absolute -bottom-10 -left-10 bg-green-700 w-60 h-60 rounded-full opacity-50"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">Butuh Sembako Sekarang?</h2>
+            <p class="text-xl mb-10 opacity-90 max-w-2xl mx-auto">Klik tombol di bawah untuk langsung terhubung dengan WhatsApp kami. Pesanan Anda akan kami proses segera!</p>
+            <a href="https://wa.me/628123456789" class="bg-orange-500 hover:bg-orange-600 text-white px-12 py-6 rounded-3xl font-bold text-2xl inline-flex items-center shadow-2xl transition transform hover:scale-105">
+                <i data-lucide="shopping-cart" class="mr-4 w-8 h-8"></i> Pesan via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-20">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center space-x-2 mb-8">
+                    <div class="bg-green-600 p-2 rounded-lg">
+                        <i data-lucide="shopping-basket" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="text-2xl font-bold">Sumber Rejeki</span>
+                </div>
+                <p class="text-gray-400 leading-relaxed">Sahabat setia keluarga dalam memenuhi kebutuhan pokok sehari-hari dengan kualitas terbaik dan harga yang paling jujur.</p>
+                <div class="flex space-x-4 mt-8">
+                    <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"><i data-lucide="facebook"></i></a>
+                    <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-green-600 transition"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-xl font-bold mb-8 border-l-4 border-yellow-400 pl-4">Menu Cepat</h3>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="#beranda" class="hover:text-white transition flex items-center"><i data-lucide="chevron-right" class="w-4 h-4 mr-2"></i> Beranda</a></li>
+                    <li><a href="#produk" class="hover:text-white transition flex items-center"><i data-lucide="chevron-right" class="w-4 h-4 mr-2"></i> Galeri Produk</a></li>
+                    <li><a href="#keunggulan" class="hover:text-white transition flex items-center"><i data-lucide="chevron-right" class="w-4 h-4 mr-2"></i> Keunggulan</a></li>
+                    <li><a href="#testimoni" class="hover:text-white transition flex items-center"><i data-lucide="chevron-right" class="w-4 h-4 mr-2"></i> Testimoni</a></li>
+                </ul>
+            </div>
+
+            <div class="col-span-1 md:col-span-2">
+                <h3 class="text-xl font-bold mb-8 border-l-4 border-yellow-400 pl-4">Hubungi Kami</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex items-start">
+                        <div class="bg-gray-800 p-3 rounded-xl mr-4">
+                            <i data-lucide="map-pin" class="text-yellow-400"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white mb-1">Alamat Toko</p>
+                            <p class="text-gray-400 text-sm">Jl. Makmur No. 123, Kel. Sejahtera, Kota Bahagia</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-gray-800 p-3 rounded-xl mr-4">
+                            <i data-lucide="phone" class="text-yellow-400"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white mb-1">Nomor WhatsApp</p>
+                            <p class="text-gray-400 text-sm">+62 812 3456 789</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-gray-800 p-3 rounded-xl mr-4">
+                            <i data-lucide="clock" class="text-yellow-400"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white mb-1">Jam Operasional</p>
+                            <p class="text-gray-400 text-sm">Buka Setiap Hari<br>07.00 - 21.00 WIB</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-gray-800 p-3 rounded-xl mr-4">
+                            <i data-lucide="mail" class="text-yellow-400"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white mb-1">Email</p>
+                            <p class="text-gray-400 text-sm">info@sumberejeki.id</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-16 pt-8 text-center text-gray-500 text-sm">
+            <p>&copy; 2024 Toko Sumber Rejeki. Semua hak cipta dilindungi undang-undang.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/628123456789" class="whatsapp-float">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+
+        // Menu Mobile Toggle
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Tutup menu mobile saat link diklik
+        const links = menu.querySelectorAll('a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Animasi Smooth Scroll untuk internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
